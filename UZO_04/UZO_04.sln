@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32922.545
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "UZO_04", "UZO_04.pyproj", "{68D8B1B0-BCCA-4BF0-BBF2-562D2B8C1986}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68D8B1B0-BCCA-4BF0-BBF2-562D2B8C1986}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68D8B1B0-BCCA-4BF0-BBF2-562D2B8C1986}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8EC90C7-F3D4-4766-86BC-9D23188C003F}
+	EndGlobalSection
+EndGlobal
